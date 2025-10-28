@@ -19,7 +19,6 @@ class TestPrueba():
     self.driver.quit()
   
   def test_prueba(self):
-    #self.driver.get("https://uvlhub-estlopper.onrender.com/login?next=%2Fnotepad")
     self.driver.get("http://127.0.0.1:5000/login?next=%2Fnotepad")
     self.driver.set_window_size(1850, 1053)
     self.driver.find_element(By.ID, "email").click()
